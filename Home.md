@@ -5,4 +5,4 @@ One important thing is that player(client) one will have to click on "Get a game
 To roll the dice, simply click on roll dice and then to move a piece, click the piece you want to move.
 When the piece is in the goal in the middle, it will no longer be able to be moved
 When one player have gotten all their game pieces into the goal, they have won the game.
-To exit the game, when the game have started, simply click the x button in the top left corner of the window.
+To exit the game, when the game have started, simply click the x button in the top left corner of the window or press esc on keyboard.
