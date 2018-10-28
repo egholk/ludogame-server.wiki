@@ -1,4 +1,5 @@
 https://imgur.com/UDpVlEU  
 
-![ludoboard](https://user-images.githubusercontent.com/37195489/47621453-82712d80-daf8-11e8-85c9-90a3e5adc450.png)
+![class](https://user-images.githubusercontent.com/37195489/47621572-26a7a400-dafa-11e8-9f1b-fe5fdf3e1bbe.jpg)
+![use case](https://user-images.githubusercontent.com/37195489/47621575-2c9d8500-dafa-11e8-9f49-4e264027df8a.jpg)
 
